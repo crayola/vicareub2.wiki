@@ -3,3 +3,4 @@
 - Change project name
 - Better colorscheme for temp line plot
 - logo
+- tooltip stickiness
