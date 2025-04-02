@@ -1,1 +1,2 @@
 - Add cloud coverage visualization
+- Add 'force data collection now' button
