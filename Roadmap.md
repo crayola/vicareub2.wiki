@@ -4,3 +4,4 @@
 - Better colorscheme for temp line plot
 - logo
 - tooltip stickiness
+- override hot water heating (e.g. disable when sunny)
